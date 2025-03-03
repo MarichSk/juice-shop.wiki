@@ -8,7 +8,7 @@
 - ✅ Ensure the **"Not yet a customer?"** button is clickable.
 - ✅ Check if the **Show/Hide** icon is displayed.
 - ✅ Test login with **valid credentials**.
-- ✅ Test login with **invalid email **.
+- ✅ Test login with **invalid email**.
 - ✅ Test login with **incorrect password**.
 - ✅ Test login with an **empty Email or Password field**.
 - ✅ Verify if the **password input is hidden** (hide password).
