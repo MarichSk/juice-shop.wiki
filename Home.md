@@ -6,7 +6,7 @@
 - ✅ Check if the **"Remember me"** checkbox is clickable.
 - ✅ Ensure the **"Log in with Google"** button is clickable.
 - ✅ Ensure the **"Not yet a customer?"** button is clickable.
-- ✅ Check if the **Show/Hide* icon is displayed.
+- ✅ Check if the **Show/Hide** icon is displayed.
 - ✅ Test login with **valid credentials**.
 - ✅ Test login with **invalid email **.
 - ✅ Test login with **incorrect password**.
